@@ -1,0 +1,16 @@
+{
+  "name": "STARK AI",
+  "short_name": "STARK",
+  "description": "STARK personal assistant: chat, voice, tasks, schedule and notes.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020b14",
+  "theme_color": "#020b14",
+  "icons": [
+    { "src": "icons/icon192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
